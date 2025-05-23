@@ -1,26 +1,54 @@
-@import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  font-family: 'Lora', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  
+  color: #F0F0F0;
+  background-color: #1E2B18;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.navbar-item:hover {
+  color: #1E2B18 !important; /* Guld farve ved hover */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.hero {
+  background-image: url(../../public/images/Baground.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.product-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .columns {
+    flex-direction: column !important;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  
+  .column.is-half {
+    width: 100% !important;
+  }
+  
+  .image.is-3by2 {
+    min-width: 100% !important;
+  }
 }
